@@ -1,106 +1,106 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.discord",
   "pages": [
     {
       "id": "notify",
-      "title": "Discord",
+      "title": "pages.notify.title",
       "route": "/ext/org.fleet.discord/notify"
     }
   ],
   "actions": [
     {
       "id": "test-message",
-      "label": "Send test message",
+      "label": "actions.test-message.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "scan-now",
-      "label": "Scan now",
+      "label": "actions.scan-now.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "discord-settings",
-      "title": "Discord",
+      "title": "panels.discord-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "discord-settings",
-      "title": "Discord notifications",
+      "title": "forms.discord-settings.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled",
+          "label": "forms.discord-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.discord-settings.fields.enabled.help"
         },
         {
           "name": "webhookURL",
-          "label": "Webhook URL (leave blank to keep)",
+          "label": "forms.discord-settings.fields.webhookURL.label",
           "kind": "text"
         },
         {
           "name": "clearWebhook",
-          "label": "Clear stored webhook",
+          "label": "forms.discord-settings.fields.clearWebhook.label",
           "kind": "boolean"
         },
         {
           "name": "mention",
-          "label": "Optional user mention ID",
+          "label": "forms.discord-settings.fields.mention.label",
           "kind": "text"
         },
         {
           "name": "notifyAdded",
-          "label": "Notify on addition",
+          "label": "forms.discord-settings.fields.notifyAdded.label",
           "kind": "boolean"
         },
         {
           "name": "notifyFinished",
-          "label": "Notify on finish",
+          "label": "forms.discord-settings.fields.notifyFinished.label",
           "kind": "boolean"
         },
         {
           "name": "notifyRemoved",
-          "label": "Notify on removal",
+          "label": "forms.discord-settings.fields.notifyRemoved.label",
           "kind": "boolean"
         },
         {
           "name": "intervalSec",
-          "label": "Scan interval (seconds)",
+          "label": "forms.discord-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.discord-settings.fields.intervalSec.help",
+          "placeholder": "forms.discord-settings.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "templateAdded",
-          "label": "Added template ({name} {hash} {size} {ratio})",
+          "label": "forms.discord-settings.fields.templateAdded.label",
           "kind": "text",
-          "placeholder": "{name} added ({size})",
+          "placeholder": "forms.discord-settings.fields.templateAdded.placeholder",
           "advanced": true
         },
         {
           "name": "templateFinished",
-          "label": "Finished template",
+          "label": "forms.discord-settings.fields.templateFinished.label",
           "kind": "text",
-          "placeholder": "{name} finished",
+          "placeholder": "forms.discord-settings.fields.templateFinished.placeholder",
           "advanced": true
         },
         {
           "name": "templateRemoved",
-          "label": "Removed template",
+          "label": "forms.discord-settings.fields.templateRemoved.label",
           "kind": "text",
-          "placeholder": "{name} removed",
+          "placeholder": "forms.discord-settings.fields.templateRemoved.placeholder",
           "advanced": true
         }
       ],
-      "description": "Webhook URL first; filters and templates stay tucked away until needed."
+      "description": "forms.discord-settings.description"
     }
   ]
 }
